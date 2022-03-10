@@ -8,7 +8,6 @@
 ***
 **Features**
 1. Gallery for viewing all the artwork (image slider)
-![image](https://user-images.githubusercontent.com/45546576/157709967-869bd569-9120-48c5-ab89-7c1b2b3fe872.png)
 2. Each person is represented as an object that has image data on it (include a search feature) 
 3. Create a Database where the people create an account where they can submit their artwork to this website (each person then becomes an object)
 4. (Other requirements needed by the project owner (Mr. Coleman) ) 
