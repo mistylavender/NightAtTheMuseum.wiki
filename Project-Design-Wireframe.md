@@ -17,6 +17,7 @@
 **TimeLine**
 * each person becomes responsible for each of the features and is assigned an issue on the scrum board 
 * Do a weekly checkup with the Project Owner: Mr. Coleman with how the night of museum website is progressing and whether there potentially needs to be changes made 
-**Update: Mr. Coleman said he would send us an email of the requirements he wanted for the Night of Museum website**
+
+* **Update: Mr. Coleman said he would send us an email of the requirements he wanted for the Night of Museum website**
 
 ***
