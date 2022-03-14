@@ -1,4 +1,5 @@
 Welcome to the RedTailedHawks wiki!
+**Project Owner: Mr. Coleman**
 
 * Rini Github Admin
 * Kira Design Manager
