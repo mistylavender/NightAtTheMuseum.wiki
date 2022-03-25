@@ -1,3 +1,36 @@
 ### Link to Complete Slide Presentation: [Link](https://docs.google.com/presentation/d/17oasyQe4Zwlv6e4KuftSSc8zoYxDBkMMNwjyzi693fI/edit#slide=id.g11f0bf22b0b_0_2)
 
-[insert screenshots] 
+Important Wireframes/Plans (from our slideshow): 
+
+![image](https://user-images.githubusercontent.com/89210546/160148992-de1481a8-b4f8-4983-a2fd-f5de1c3fafee.png)
+
+![image](https://user-images.githubusercontent.com/89210546/160149247-f4134544-e10e-40f8-8806-4090378244a5.png)
+
+![image](https://user-images.githubusercontent.com/89210546/160149144-5dc864ad-7aa7-451a-ae48-3cb5e753490f.png)
+
+![image](https://user-images.githubusercontent.com/89210546/160149341-142f1824-dfff-47f3-9d7f-a660120acdad.png)
+
+![image](https://user-images.githubusercontent.com/89210546/160149437-36eaf8a5-c80f-4626-97fb-8a6d791b93e3.png)
+
+![image](https://user-images.githubusercontent.com/89210546/160149191-751087c1-f925-44af-9634-268b2f7fabde.png)
+
+![image](https://user-images.githubusercontent.com/89210546/160149518-f6bbc21f-c793-4788-b237-a5f1eceb7841.png)
+
+
+
+![image](https://user-images.githubusercontent.com/89210546/160149472-02b544f3-dcd3-4cd5-8fad-ad50fd98bb84.png)
+
+
+![image](https://user-images.githubusercontent.com/89210546/160149636-48409d32-7767-458e-99e0-6cd529d4b643.png)
+
+
+
+
+
+
+
+
+
+
+
+
