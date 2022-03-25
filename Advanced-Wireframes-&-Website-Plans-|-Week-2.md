@@ -16,10 +16,9 @@ Important Wireframes/Plans (from our slideshow):
 
 ![image](https://user-images.githubusercontent.com/89210546/160149518-f6bbc21f-c793-4788-b237-a5f1eceb7841.png)
 
-
-
 ![image](https://user-images.githubusercontent.com/89210546/160149472-02b544f3-dcd3-4cd5-8fad-ad50fd98bb84.png)
 
+![image](https://user-images.githubusercontent.com/89210546/160150588-98b410fd-f848-4008-a0b8-cfb71fc099fa.png)
 
 ![image](https://user-images.githubusercontent.com/89210546/160149636-48409d32-7767-458e-99e0-6cd529d4b643.png)
 
