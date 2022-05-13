@@ -1,5 +1,14 @@
 ### Link to Complete Slide Presentation: [Link](https://docs.google.com/presentation/d/17oasyQe4Zwlv6e4KuftSSc8zoYxDBkMMNwjyzi693fI/edit#slide=id.g11f0bf22b0b_0_2)
 
+5/11 - 5/18:
+
+5/18 - 5/25:
+
+5/25 - 6/1:
+
+6/1 - 6/6:
+
+
 Important Wireframes/Plans (from our slideshow): 
 
 ![image](https://user-images.githubusercontent.com/89210546/160148992-de1481a8-b4f8-4983-a2fd-f5de1c3fafee.png)
