@@ -1,8 +1,14 @@
 ### Link to Complete Slide Presentation: [Link](https://docs.google.com/presentation/d/17oasyQe4Zwlv6e4KuftSSc8zoYxDBkMMNwjyzi693fI/edit#slide=id.g11f0bf22b0b_0_2)
 
-5/11 - 5/18:
+PBL Plan:
+
+5/11 - 5/18: 
+Backend Databases (Creating tables): Natasha, Ridhima
+Frontend (Home page, Light/Dark Mode): Kira, Rini
+Deployment (getting Raspberry Pi set up): Kira, Natasha
 
 5/18 - 5/25:
+
 
 5/25 - 6/1:
 
