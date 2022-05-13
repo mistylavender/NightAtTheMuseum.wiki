@@ -3,9 +3,9 @@
 PBL Plan:
 
 5/11 - 5/18: 
-Backend Databases (Creating tables): Natasha, Ridhima
-Frontend (Home page, Light/Dark Mode): Kira, Rini
-Deployment (getting Raspberry Pi set up): Kira, Natasha
+- Backend Databases (Creating tables): Natasha, Ridhima
+- Frontend (Home page, Light/Dark Mode): Kira, Rini
+- Deployment (getting Raspberry Pi set up): Kira, Natasha
 
 5/18 - 5/25:
 
