@@ -3,16 +3,24 @@
 PBL Plan:
 
 5/11 - 5/18: 
-- Backend Databases (Creating tables): Natasha, Ridhima
+- Backend Databases (Creating tables, setting up basics of database): Natasha, Ridhima
 - Frontend (Home page, Light/Dark Mode): Kira, Rini
 - Deployment (getting Raspberry Pi set up): Kira, Natasha
 
 5/18 - 5/25:
-
+- Backend Databases (Assigning roles and using POJOs in databases to secure): Natasha, Ridhima
+- Frontend (Pages for adding art, login page, inputs): Kira, Rini
+- Deployment (getting Raspberry Pi set up, fixing any possible errors with setups): Kira, Natasha
 
 5/25 - 6/1:
+- Backend Databases (Connect Frontend to Backend w/ Databases for Login pages, Search Bar can search through Database roles): Natasha, Ridhima
+- Frontend (About page, Image Gallery, Only being able to add/access through certain accounts, is complete without any errors + update navbar to match): Kira, Rini
+- Deployment (ensuring that it is fully deployed and updated as the website gets updated as it is pushed): Kira, Natasha
 
 6/1 - 6/6:
+- Backend Databases (Ensuring that teacher/student accounts are set up and ready to be used/presented): Natasha, Ridhima
+- Frontend (Making the website as easy to use as possible w/ all the pages fully set up): Kira, Rini
+- Deployment (ensuring that it is fully deployed and updated as the website gets updated): Kira, Natasha
 
 
 Important Wireframes/Plans (from our slideshow): 
