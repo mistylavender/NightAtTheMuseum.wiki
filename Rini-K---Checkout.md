@@ -71,3 +71,5 @@ Tickets for organization & weekly plans:
 
 Scrum Board organization to keep track of tasks:
 <img width="1186" alt="Screen Shot 2022-06-02 at 1 24 02 AM" src="https://user-images.githubusercontent.com/89210546/171587702-878c9ec3-25a5-48ef-8356-a335ed8797ba.png">
+
+Success/Achievement - Gallery must have both cards/display & uploads working. I got the cards, display, and all frontend work completed, but the uploads had yet to be completed by the deadline by my teammates. 
