@@ -32,6 +32,14 @@ About:
 Example on website:
 <img width="213" alt="Screen Shot 2022-06-02 at 1 26 39 AM" src="https://user-images.githubusercontent.com/89210546/171588073-cc5210cf-dda3-4e4b-bb79-72f192478fe4.png">
 
+Buttons on home page:
+
+<img width="477" alt="Screen Shot 2022-06-03 at 1 43 44 AM" src="https://user-images.githubusercontent.com/89210546/171820742-c88d8659-5b3d-48e8-b55f-450a6006d0a9.png">
+
+Example on website:
+
+<img width="750" alt="Screen Shot 2022-06-03 at 1 43 52 AM" src="https://user-images.githubusercontent.com/89210546/171820768-37fddbe3-81dd-4164-8e04-2e8a5e020b13.png">
+
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 # Presenting at N@TM:
