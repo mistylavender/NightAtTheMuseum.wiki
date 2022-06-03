@@ -1,3 +1,13 @@
+# Table of Contents
+| # | Title | 
+|:-:| :---: | 
+| 1 | [N@TM](https://github.com/mistylavender/RedTailedHawks/wiki/Rini-K---Checkout/_edit#came-to-ntm-from-6-730-pm-we-checked-out-the-rest-of-the-museum-while-waiting-for-our-shift) | 
+| 2 | [Code w/ Tangibles](https://github.com/mistylavender/RedTailedHawks/wiki/Rini-K---Checkout/_edit#videos) | 
+| 3 | [Presenting at N@TM](https://github.com/mistylavender/RedTailedHawks/wiki/Rini-K---Checkout/_edit#presenting-at-ntm) | 
+| 4 | [GitHub Contributions](https://github.com/mistylavender/RedTailedHawks/wiki/Rini-K---Checkout/_edit#other)
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
 # Came to N@TM from 6-7:30 pm. We checked out the rest of the museum while waiting for our shift:
 
 <img width="465" alt="Screen Shot 2022-06-02 at 1 13 40 AM" src="https://user-images.githubusercontent.com/89210546/171585758-a25387ec-7edd-452a-86b7-2cdc1d4a63cb.png">
@@ -68,7 +78,7 @@ Individual code tangibles:
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
-#Other 
+# Other 
 
 **- Tables (team accomplishments)**
 **- All features are directly related to website purpose (organized method for n@tm uploads)**
